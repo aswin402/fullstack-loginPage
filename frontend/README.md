@@ -52,7 +52,11 @@ Styling	    Tailwind (for layout) + SCSS (for theme/colors)
 
 
 
+# Run servers
 
+Backend: npx ts-node-dev server.ts
+
+Frontend: npm run dev
 
 
 
